@@ -1,0 +1,10 @@
+@Movies.API_HostAddress = https://localhost:5001
+
+GET {{Movies.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
+
+### Movies endpoint (GET all)
+GET {{Movies.API_HostAddress}}/api/movies
+Accept: application/json
