@@ -36,7 +36,8 @@ public static class Config
                 IdentityServerConstants.StandardScopes.Profile,
                 IdentityServerConstants.StandardScopes.Address,
                 IdentityServerConstants.StandardScopes.Email,
-                "movieAPI",
+                "movies.read", 
+                "movies.write",
                 "roles"
             }
         }
@@ -48,7 +49,8 @@ public static class Config
     /// </summary>
     public static IEnumerable<ApiScope> ApiScopes =>
     [
-        new("movieAPI", "Movie API")
+       new ApiScope("movies.read", "Read access to Movies API"),
+       new ApiScope("movies.write", "Write access to Movies API")
     ];
 
     /// <summary>

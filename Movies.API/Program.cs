@@ -3,13 +3,11 @@ var builder = WebApplication.CreateBuilder(args);
 builder.Services
     .AddApiBasics()
     .AddMoviesDb()
-    .AddOpenApiDocument()
-    .AddApiSecurity(builder.Configuration);
+    .AddOpenApiDocument();
 
 var app = builder.Build();
 
 app.UseApiBasics()
-   .UseApiSecurity()
    .MapApi();
 
 await app.EnsureDbCreatedAsync();

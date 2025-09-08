@@ -1,12 +1,10 @@
 var builder = WebApplication.CreateBuilder(args);
 
-builder.Services.AddIdentityServerConfig(builder.Configuration);
+builder.Services.AddApplicationServices(builder.Configuration);
 
 var app = builder.Build();
 
-app.UseRouting();
-app.UseIdentityServer();
-
-app.MapGet("/", () => Results.Ok("IdentityServer is running..."));
+app.UseApplicationPipeline(app.Environment)
+   .MapApplicationEndpoints();
 
 await app.RunAsync();

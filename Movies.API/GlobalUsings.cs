@@ -1,8 +1,12 @@
-﻿global using Microsoft.AspNetCore.Mvc;
-global using Microsoft.EntityFrameworkCore;
-global using Movies.API.Data;
-global using Movies.API.Models;
-global using Movies.API.Extensions;
-global using Microsoft.IdentityModel.Tokens;
+﻿global using System.Security.Claims;
+global using Microsoft.AspNetCore.Authentication.JwtBearer;
 global using Microsoft.AspNetCore.Authorization;
-
+global using Microsoft.AspNetCore.Mvc;
+global using Microsoft.AspNetCore.Routing;
+global using Microsoft.EntityFrameworkCore;
+global using Microsoft.IdentityModel.Tokens;
+global using Movies.API.Data;
+global using Movies.API.Extensions;
+global using Movies.API.Features.Identity;
+global using Movies.API.Features.Movies;
+global using Movies.API.Models;

@@ -7,7 +7,7 @@ public static class IdentityServerExtensions
             .AddInMemoryClients(Config.Clients(configuration))
             .AddInMemoryApiScopes(Config.ApiScopes)
             .AddInMemoryIdentityResources(Config.IdentityResources)
-            .AddTestUsers(Config.TestUsers)
+            .AddTestUsers(TestUsers.Users)
             .AddDeveloperSigningCredential();
 
         return services;
